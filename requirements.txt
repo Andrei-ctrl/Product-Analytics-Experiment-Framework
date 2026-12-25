@@ -1,7 +1,8 @@
-pandas
-numpy
-sqlalchemy
-psycopg2-binary
-statsmodels
-matplotlib
-jupyter
+pandas==3.1.2
+numpy==2.5.5
+SQLAlchemy==2.1.10
+psycopg2-binary==2.9.13
+statsmodels==0.15.0
+scipy==1.18.1
+matplotlib==3.11.2
+jupyter==1.1.1
